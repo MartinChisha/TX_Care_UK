@@ -1,0 +1,105 @@
+:root {
+  --primary: #1a76d2;
+  --primary-dark: #0d47a1;
+  --secondary: #4db6ac;
+  --light: #f8f9fa;
+  --dark: #212529;
+  --text: #333333;
+  --sans: 'Open Sans', sans-serif;
+  --heading: 'Montserrat', sans-serif;
+
+  font: 16px/1.6 var(--sans);
+  color: var(--text);
+  background: var(--light);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+a {
+  color: var(--primary);
+  text-decoration: none;
+}
+
+code {
+  font-family: ui-monospace, Consolas, monospace;
+  background: #e8eef5;
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+}
+
+.app {
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+}
+
+.site-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem 1.5rem;
+  background: #ffffff;
+  border-bottom: 3px solid var(--secondary);
+  box-shadow: 0 1px 4px rgba(33, 37, 41, 0.08);
+}
+
+.brand {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--primary);
+  font-size: 1.25rem;
+}
+
+.site-header nav a {
+  font-weight: 600;
+  color: var(--primary-dark);
+}
+
+.site-header nav a.active {
+  border-bottom: 2px solid var(--secondary);
+}
+
+main {
+  flex: 1;
+  width: min(720px, calc(100% - 2rem));
+  margin: 2.5rem auto;
+}
+
+.panel {
+  background: #ffffff;
+  border-radius: 12px;
+  padding: 2rem;
+  box-shadow: 0 8px 24px rgba(26, 118, 210, 0.08);
+}
+
+.eyebrow {
+  margin: 0 0 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--secondary);
+}
+
+h1 {
+  font-family: var(--heading);
+  font-weight: 700;
+  color: var(--primary-dark);
+  font-size: 2.25rem;
+  line-height: 1.2;
+  margin: 0 0 1rem;
+}
+
+p {
+  margin: 0;
+}
